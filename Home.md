@@ -1,6 +1,6 @@
 # Welcome to James Joyner's SysOps4u Wiki!
 
-## Professional Summary
+## Summary
 DevOps Engineer with over 20 years experience. Looking to expand my career as a technical writer.
 
 ## Skills
